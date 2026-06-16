@@ -1,0 +1,17 @@
+.git
+.gitignore
+.vscode
+.idea
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+htmlcov
+.coverage
+.venv
+venv
+.env
+*.md
+Dockerfile
+docker-compose.yaml
+.dockerignore
